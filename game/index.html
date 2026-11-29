@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crashyard — Build it. Launch it. Break it.</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🧱 CRASHYARD <span class="tagline">Build it. Launch it. Break it.</span></div>
+  <div class="challenges" role="group" aria-label="Challenges">
+    <button data-challenge="free" class="active">Free Play</button>
+    <button data-challenge="bridge">🌉 Bridge the Gap</button>
+    <button data-challenge="tower">🗼 Sky Tower</button>
+    <button data-challenge="demolition">💥 Demolition</button>
+  </div>
+</header>
+
+<nav class="toolbar" aria-label="Build and spawn toolbar">
+  <span class="group-label">BUILD</span>
+  <button data-tool="crate" class="active" title="Crate — stackable wooden box (1)">📦 Crate</button>
+  <button data-tool="plank" title="Plank — long beam, snaps under strain (2)">🪵 Plank</button>
+  <button data-tool="wheel" title="Wheel — rolls, motorised on the rover (3)">🛞 Wheel</button>
+  <button data-tool="ball" title="Ball — heavy, bounces (4)">🔵 Ball</button>
+  <button data-tool="balloon" title="Balloon — floats up (5)">🎈 Balloon</button>
+  <button data-tool="rocket" title="Rocket — lights and thrusts (6)">🚀 Rocket</button>
+  <button data-tool="bomb" title="Bomb — 1.4s fuse, then boom (7)">💣 Bomb</button>
+  <button data-tool="pin" title="Pin — fixed anchor to hang ropes from (8)">📌 Pin</button>
+  <button data-tool="rope" title="Rope — ties two parts together (9)">🪢 Rope</button>
+  <span class="group-label">TOOLS</span>
+  <button data-tool="grab" title="Grab — drag and throw parts (0)">✋ Grab</button>
+  <button data-tool="weld" title="Weld — join two parts (V)">🔗 Weld</button>
+  <button data-tool="delete" title="Delete — remove a part (X)">🗑️ Delete</button>
+  <span class="group-label">WORLD</span>
+  <button id="pauseBtn" title="Pause / resume (Space)">⏸️ Pause</button>
+  <button id="gravityBtn" title="Flip gravity (G)">🔄 Gravity</button>
+  <button id="windBtn" title="Wind on / off (W)">💨 Wind</button>
+  <button id="undoBtn" title="Undo last placement (U)">↩️ Undo</button>
+  <button id="clearBtn" title="Clear the yard (C)">🧹 Clear</button>
+  <button id="soundBtn" title="Sound on / off">🔊 Sound on</button>
+  <button id="helpBtn" title="How to play">❓ Help</button>
+</nav>
+
+<main>
+  <canvas id="game" width="1280" height="720" aria-label="Crashyard physics sandbox: build parts, drive the rover, knock towers down"></canvas>
+</main>
+
+<footer class="statusbar">
+  <span id="score">Score 0 · Parts 0 · Breaks 0 · Best 0</span>
+  <span id="status" role="status" aria-live="polite">Loading Crashyard…</span>
+  <span class="keys">A/D drive · Space pause · G gravity · W wind · R ignite · U undo</span>
+</footer>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

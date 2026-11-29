@@ -1,0 +1,72 @@
+/* Crashyard chrome: dark workshop header, a bright build toolbar and a
+   status bar, all plain CSS — no fonts or images from the network. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #1d2733;
+  color: #eef2f6;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 8px 14px;
+  background: #14202e;
+  border-bottom: 2px solid #0b141d;
+}
+.brand { font-size: 22px; font-weight: 800; letter-spacing: 1px; }
+.brand .tagline { font-size: 13px; font-weight: 400; color: #ffd23f; margin-left: 8px; }
+.challenges { display: flex; gap: 8px; margin-left: auto; }
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #243447;
+  border-bottom: 2px solid #0b141d;
+}
+.group-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #9fb4c8;
+  margin: 0 2px 0 8px;
+}
+button {
+  font: inherit;
+  font-size: 14px;
+  color: #eef2f6;
+  background: #3a4f66;
+  border: 1px solid #5b748e;
+  border-radius: 8px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+button:hover { background: #4a637f; }
+button.active {
+  background: #ffd23f;
+  color: #14202e;
+  border-color: #ffd23f;
+  font-weight: 700;
+}
+main { display: flex; justify-content: center; background: #101820; }
+canvas {
+  display: block;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  cursor: crosshair;
+}
+.statusbar {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 8px 14px;
+  background: #14202e;
+  font-size: 14px;
+}
+#score { font-weight: 700; color: #ffd23f; white-space: nowrap; }
+#status { flex: 1; color: #cfe0ee; }
+.keys { color: #9fb4c8; font-size: 12px; white-space: nowrap; }
